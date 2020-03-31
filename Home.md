@@ -40,7 +40,7 @@
 |     Umbrella      | [Swift Umbrella 框架](./articles/Umbrella.md)| |
 | Drrrible | [Drrrible 源码阅读](./articles/Drrrible_read_code.md) |  |
 | SectionReactor | [「SectionReactor」RxSwift 下 Cell 中的事件通知 TableView / CollectionView 的刷新](./articles/SectionReactor_code_read.md) | |
-| FluentDarkModeKit | [微软的暗黑模式适配框架](./FluentDarkModeKit-微软的暗黑模式适配框架.md) | |
+| FluentDarkModeKit | [微软的暗黑模式适配框架](./FluentDarkModeKit-微软的暗黑模式适配框架) | |
 
 
 
